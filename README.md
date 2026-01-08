@@ -89,5 +89,5 @@ A one-to-many relationship is established between Deviation ID and CAPA records.
 
 ---
 
-## 📌 Author
+## Author
 Aanya Ahluwalia
